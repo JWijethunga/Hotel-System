@@ -1,4 +1,4 @@
-
+# Hotel System
 
 A lightweight, console-based Hotel Management System written in C. This application allows hotel staff to manage room bookings, handle guest check-ins/check-outs, and generate bills automatically.
 
