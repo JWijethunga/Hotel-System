@@ -1,7 +1,4 @@
-from weasyprint import HTML
 
-# Content for the README.md file
-readme_content = """# Hotel Management System (C-based)
 
 A lightweight, console-based Hotel Management System written in C. This application allows hotel staff to manage room bookings, handle guest check-ins/check-outs, and generate bills automatically.
 
